@@ -20,7 +20,7 @@ The Personal Finance App allows users to manage their financial data efficiently
 <img src="src/assets/images/finance1.png" alt="Desktop view" width="600"/>
 
 ### Recurring bills page
-<img src="src/assets/images/finance2.png" alt="Mobile view" width="300"/>
+<img src="src/assets/images/finance2.png" alt="Mobile view" width="600"/>
 
 ### Budgets page
 <img src="src/assets/images/finance3.png" alt="Dashboard view" width="600"/>
