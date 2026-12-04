@@ -9,15 +9,12 @@ import bills from '../assets/images/bills.svg'
 import arrow from '../assets/images/arrow.svg'
 
 
-
 const Navbar = ({setNavWidth}) => {
   const location = useLocation(); 
   const [menuMinimized, setMenuMinimized] = useState(false)
   const [size, setSize] = useState(window.innerWidth)
   const elementRef = useRef(null);
   
-  
-
   useEffect(() => {
     const handleResize = () => {
       setSize(window.innerWidth)
@@ -32,7 +29,6 @@ const Navbar = ({setNavWidth}) => {
       setMenuMinimized(false);
     }
   }, [size, menuMinimized]);
-
  
   useEffect(() => {
     const observer = new ResizeObserver((entries) => {
