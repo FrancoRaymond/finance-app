@@ -13,7 +13,7 @@ const Transactions = () => {
 
   useEffect(() => {
     sortTransactions( searchTerm, categoryFilter, sortType )
-  }, [searchTerm, sortType, categoryFilter, transactions])
+  }, [searchTerm, sortType, categoryFilter, transactions, filteredTransactions])
 
   return (
     <div className='py-5 px-2 md:px-5 w-full mb-10 sm:mb-14 md:mb-0'>
